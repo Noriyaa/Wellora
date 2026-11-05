@@ -801,3 +801,121 @@ hr{
 .artli:hover {
     color: #248c5a;
 }
+
+.dontcry {
+    background: #ffffff;
+    width: 100%;
+    max-width: 670px;
+    padding: 36px;
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #102d27;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #888;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 28px;
+}
+
+input {
+    width: 100%;
+    padding: 19px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fafafa;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 18px;
+}
+
+input:focus {
+    border-color: #25a66a;
+}
+
+.result {
+    background: #f5faf7;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.result p {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.result h2 {
+    font-size: 48px;
+    color: #24a66a;
+}
+
+.result span {
+    color: #777;
+    font-size: 14px;
+}
+
+button {
+    width: 100%;
+    padding: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #25a66a;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 12px;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #198b56;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.reset {
+    background: #e8f2ed;
+    color: #25875c;
+}
+
+.reset:hover {
+    background: #d9eae0;
+}
+
+.info {
+    text-align: center;
+    color: #999;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+@media (max-width: 480px) {
+    .dontcry {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}
+
+.garis-pemisah {
+    border: none;
+    border-top: 2px solid #e0e0e0; /* Ketebalan dan warna garis */
+    width: 100%;
+    max-width: 670px;             /* Menyesuaikan lebar kotak di bawahnya */
+    margin: 30px auto
+}
