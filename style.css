@@ -1,11 +1,9 @@
 :root{
-  --warna-hijau-gelap : var(#12372a);
-  --warna-button : #2ead70;
-  --warna-text-desc : #52606d;
-  --size-text-desc : 16px;
+  --warna-hijau-gelap: #12372a;
+  --warna-button: #2ead70;
+  --warna-text-desc: #52606d;
+  --size-text-desc: 16px;
 }
-
-
 
 * {
   box-sizing: border-box;
@@ -671,251 +669,256 @@ hr{
 }
 
 .art {
-    width: 90%;
-    max-width: 1100px;
-    margin: 0 auto;
-    padding: 52px 0 0;
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 52px 0 60px;
 }
 
 .arthead{
-    max-width: 620px;
-    margin: 0 auto;
-    text-align: center;
+  max-width: 620px;
+  margin: 0 auto;
+  text-align: center;
 }
 
 .artbadge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin-bottom: 8px;
-    color: #52606d;
-    font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  color: #52606d;
+  font-size: 13px;
 }
 
 .arthead h2 {
-    margin-bottom: 12px;
-    color: var(--hijau-ireng);
-    font-size: 32px;
-    font-weight: 800;
-    line-height: 1.2;
+  margin-bottom: 12px;
+  color: var(--warna-hijau-gelap);
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
 }
 
 .arthead p {
-    color: #687780;
-    font-size: 13px;
-    line-height: 1.65;
+  color: #687780;
+  font-size: 13px;
+  line-height: 1.65;
 }
 
 .artgrid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px;
-    margin-top: 54px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 54px;
 }
 
 .artcard {
-    display: flex;
-    min-width: 0;
-    flex-direction: column;
-    overflow: hidden;
-    border: 1px solid #e8f0eb;
-    border-radius: 22px;
-    background: #ffffff;
-    box-shadow: 0 8px 24px rgba(18, 55, 42, 0.08);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #e8f0eb;
+  border-radius: 22px;
+  background: #ffffff;
+  box-shadow: 0 8px 24px rgba(18, 55, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .artcard:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 14px 30px rgba(46, 173, 112, 0.18);
+  transform: translateY(-5px);
+  box-shadow: 0 14px 30px rgba(46, 173, 112, 0.18);
 }
 
 .artimg{
-    width: 100%;
-    height:300px;
-    overflow: hidden;
-    background-color: #e7f7ee;
+  display: block;
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  background-color: #e7f7ee;
+  transition: transform 0.3s ease;
 }
 
-.artimg:hover{
-    transform: scale(1.06);
+.artcard:hover .artimg{
+  transform: scale(1.06);
 }
 
 .artkon {
-    display: flex;
-    flex: 1;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 18px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 18px;
+  background: #ffffff;
 }
 
 .artmet {
-    display: flex;
-    width: 100%;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin-bottom: 12px;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 12px;
 }
 
 .arttag {
-    padding: 4px 10px;
-    border: 1px solid #e1f2e8;
-    border-radius: 20px;
-    background: #f1faf4;
-    color: #2aad70;
-    font-size: 10px;
+  padding: 4px 10px;
+  border: 1px solid #e1f2e8;
+  border-radius: 20px;
+  background: #f1faf4;
+  color: #2aad70;
+  font-size: 10px;
 }
 
 .artread {
-    color: #687780;
-    font-size: 10px;
+  color: #687780;
+  font-size: 10px;
 }
 
 .arttit {
-    margin-bottom: 8px;
-    color: #12372a;
-    font-size: 16px;
-    font-weight: 800;
-    line-height: 1.4;
+  margin-bottom: 8px;
+  color: #12372a;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.4;
 }
 
 .artsnip {
-    margin-bottom: 14px;
-    color: #687780;
-    font-size: 12px;
-    line-height: 1.6;
+  margin-bottom: 14px;
+  color: #687780;
+  font-size: 12px;
+  line-height: 1.6;
 }
 
 .artli {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    margin-top: auto;
-    color: #2aad70;
-    font-size: 12px;
-    font-weight: 700;
-    text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: auto;
+  color: #2aad70;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
 }
 
 .artli:hover {
-    color: #248c5a;
+  color: #248c5a;
 }
 
 .dontcry {
-    background: #ffffff;
-    width: 100%;
-    max-width: 670px;
-    padding: 36px;
-    border-radius: 12px;
-    border: 1px solid #e0e0e0;
-    margin: 0 auto;
+  background: #ffffff;
+  width: 100%;
+  max-width: 670px;
+  padding: 36px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  margin: 0 auto;
 }
 
 h1 {
-    color: #102d27;
-    font-size: 30px;
-    margin-bottom: 10px;
+  color: #102d27;
+  font-size: 30px;
+  margin-bottom: 10px;
 }
 
 .description {
-    color: #888;
-    font-size: 15px;
-    line-height: 1.5;
-    margin-bottom: 28px;
+  color: #888;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 28px;
 }
 
 input {
-    width: 100%;
-    padding: 19px;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    background: #fafafa;
-    font-size: 15px;
-    outline: none;
-    margin-bottom: 18px;
+  width: 100%;
+  padding: 19px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background: #fafafa;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 18px;
 }
 
 input:focus {
-    border-color: #25a66a;
+  border-color: #25a66a;
 }
 
 .result {
-    background: #f5faf7;
-    border-radius: 10px;
-    padding: 25px;
-    text-align: center;
-    margin-bottom: 18px;
+  background: #f5faf7;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  margin-bottom: 18px;
 }
 
 .result p {
-    color: #777;
-    font-size: 14px;
-    margin-bottom: 8px;
+  color: #777;
+  font-size: 14px;
+  margin-bottom: 8px;
 }
 
 .result h2 {
-    font-size: 48px;
-    color: #24a66a;
+  font-size: 48px;
+  color: #24a66a;
 }
 
 .result span {
-    color: #777;
-    font-size: 14px;
+  color: #777;
+  font-size: 14px;
 }
 
 button {
-    width: 100%;
-    padding: 16px;
-    border: none;
-    border-radius: 30px;
-    background: #25a66a;
-    color: white;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    margin-bottom: 12px;
-    transition: 0.2s;
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 30px;
+  background: #25a66a;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: 0.2s;
 }
 
 button:hover {
-    background: #198b56;
+  background: #198b56;
 }
 
 button:active {
-    transform: scale(0.98);
+  transform: scale(0.98);
 }
 
 .reset {
-    background: #e8f2ed;
-    color: #25875c;
+  background: #e8f2ed;
+  color: #25875c;
 }
 
 .reset:hover {
-    background: #d9eae0;
+  background: #d9eae0;
 }
 
 .info {
-    text-align: center;
-    color: #999;
-    font-size: 13px;
-    margin-top: 12px;
+  text-align: center;
+  color: #999;
+  font-size: 13px;
+  margin-top: 12px;
 }
 
 @media (max-width: 480px) {
-    .dontcry {
-        padding: 24px;
-    }
+  .dontcry {
+    padding: 24px;
+  }
 
-    h1 {
-        font-size: 26px;
-    }
+  h1 {
+    font-size: 26px;
+  }
 }
 
 .garis-pemisah {
-    border: none;
-    border-top: 2px solid #e0e0e0; /* Ketebalan dan warna garis */
-    width: 100%;
-    max-width: 670px;             /* Menyesuaikan lebar kotak di bawahnya */
-    margin: 30px auto
+  border: none;
+  border-top: 2px solid #e0e0e0; /* Ketebalan dan warna garis */
+  width: 100%;
+  max-width: 670px;             /* Menyesuaikan lebar kotak di bawahnya */
+  margin: 30px auto
 }
